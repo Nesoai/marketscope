@@ -281,7 +281,7 @@ footer{max-width:1320px;margin:0 auto;padding:0 22px 40px;color:var(--faint);fon
   <dt>Do I need an appraisal or a market study?</dt>
   <dd>They answer different questions. An appraisal states an opinion of value on a defined date and must be produced by a licensed appraiser, usually engaged by the lender. A market study tests whether demand exists for what you intend to build. Most construction deals need both, and the market study normally comes first.</dd>
 </dl>
-<p class="nqa-foot">MarketScope is free to run in your browser with no account, and it installs — see below to put it on your phone or desktop.  Pro comes with the Tools Pro pass for all eight NESO tools (options and prices at nesohq.com/tools-pro): it adds the printable exhibit, editing and depth, and you can cancel any month. Built by <a href="https://nesohq.com/">NESO</a>, an advisory and tools practice for business and real estate. Questions: <a href="https://neso-queue.nesoai-us.workers.dev/form/intake?source=tool-marketscope">send them here</a>.</p>
+<p class="nqa-foot">MarketScope is free to run in your browser with no account, and it installs — see below to put it on your phone or desktop.  Pro is $19 a month on its own, or comes with the Tools Pro pass for all eight NESO tools (nesohq.com/tools-pro): it adds the printable exhibit, editing and depth, and you can cancel any month. Built by <a href="https://nesohq.com/">NESO</a>, an advisory and tools practice for business and real estate. Questions: <a href="https://neso-queue.nesoai-us.workers.dev/form/intake?source=tool-marketscope">send them here</a>.</p>
 </section>
 <footer>MarketScope · v1.12 &middot; <a href="https://neso-queue.nesoai-us.workers.dev/form/feedback?source=marketscope" target="_blank" rel="noopener">Feedback</a> · © 2026 NESO — all rights reserved · Educational structure, user-supplied data. Works with <a href="https://capstack.nesohq.com/">CapStack</a> + <a href="https://proforma.nesohq.com/">ProForma</a>.</footer>
 <div id="modal"><div id="mcard"><button class="closex" id="mClose">×</button><h2 id="mTitle"></h2><div id="mBody"></div></div></div>
@@ -296,7 +296,7 @@ footer{max-width:1320px;margin:0 auto;padding:0 22px 40px;color:var(--faint);fon
 /* ============ MARKETSCOPE v1.0 — config ============ */
 const BUY_URL="https://nesohq.gumroad.com/l/niyhs"; // the Tools Pro pass: Pro in all eight NESO tools
 const NESO_CTA="https://neso-queue.nesoai-us.workers.dev/form/intake?track=re&services="+encodeURIComponent("Lender-Ready Market Study (Standard)")+"&credits=12&source=marketscope";
-const TOOL_BUY="https://nesohq.gumroad.com/l/glhjt", TOOL_LIVE=false; // MarketScope Pro on its own, $19 a month (a principal, 4 Dec 2026); TOOL_LIVE turns true once a principal publishes it
+const TOOL_BUY="https://nesohq.gumroad.com/l/glhjt", TOOL_LIVE=true; // MarketScope Pro on its own, $19 a month (a principal, 4 Dec 2026); published 4 Dec 2026 after a principal's yes
 const PASS_PRICE=Date.now()<Date.parse("2027-01-01T00:00:00-06:00")?"$29 a month":"$59 a month"; // the pass is $59 a month from 1 Jan 2027; December members keep their price
 const PRICE_TXT=TOOL_LIVE?"from $19 a month":PASS_PRICE;
 try{const pv=document.querySelector('#probar .pv');if(pv)pv.innerHTML='&#11088; Pro &mdash; '+(TOOL_LIVE?'$19 a month, or all eight tools in the pass':PASS_PRICE+', all eight tools');}catch(e){}
