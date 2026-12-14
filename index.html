@@ -313,9 +313,9 @@ footer{max-width:1320px;margin:0 auto;padding:0 22px 40px;color:var(--faint);fon
 
 <script>
 /* ============ MARKETSCOPE v1.0 — config ============ */
-const BUY_URL="https://nesohq.gumroad.com/l/niyhs"; // the Tools Pro pass: Pro in all eight NESO tools
+const BUY_URL="https://nesohq.gumroad.com/l/niyhs?wanted=true"; // the Tools Pro pass: Pro in all eight NESO tools
 const NESO_CTA="https://neso-queue.nesoai-us.workers.dev/form/intake?track=re&services="+encodeURIComponent("Lender-Ready Market Study (Standard)")+"&credits=12&source=marketscope";
-const TOOL_BUY="https://nesohq.gumroad.com/l/glhjt", TOOL_LIVE=true; // MarketScope Pro on its own, $19 a month (a principal, 4 Dec 2026); published 4 Dec 2026 after a principal's yes
+const TOOL_BUY="https://nesohq.gumroad.com/l/glhjt?wanted=true", TOOL_LIVE=true; // MarketScope Pro on its own, $19 a month (a principal, 4 Dec 2026); published 4 Dec 2026 after a principal's yes
 const PASS_PRICE=Date.now()<Date.parse("2027-01-01T00:00:00-06:00")?"$29 a month":"$59 a month"; // the pass is $59 a month from 1 Jan 2027; December members keep their price
 const PRICE_TXT=TOOL_LIVE?"from $19 a month":PASS_PRICE;
 try{const pv=document.querySelector('#probar .pv');if(pv)pv.innerHTML='&#11088; Pro &mdash; '+(TOOL_LIVE?'$19 a month, or all eight tools in the pass':PASS_PRICE+', all eight tools');}catch(e){}
