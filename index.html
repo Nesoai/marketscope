@@ -170,21 +170,93 @@ footer{max-width:1320px;margin:0 auto;padding:0 22px 40px;color:var(--faint);fon
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MarketScope", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (web browser)", "url": "https://marketscope.nesohq.com/", "description": "A structured market study written to underwriting standard: demographics, demand, comps, absorption — rebuildable line by line. Free in your browser; the Tools Pro pass (all eight NESO tools) adds depth and print.", "browserRequirements": "Runs in any modern browser. No account required.", "publisher": {"@type": "Organization", "name": "NESO", "url": "https://nesohq.com/", "telephone": "+1-901-295-0322"}, "offers": [{"@type": "Offer", "name": "MarketScope (free)", "price": "0", "priceCurrency": "USD", "description": "The complete analysis with your own numbers, in the browser, with no account."}, {"@type": "Offer", "name": "NESO Tools Pro pass", "price": "29", "priceCurrency": "USD", "url": "https://nesohq.gumroad.com/l/niyhs", "description": "Pro in all eight NESO tools, $29 a month; cancel any month."}], "isAccessibleForFree": true}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does a lender-ready market study include?", "acceptedAnswer": {"@type": "Answer", "text": "Trade-area definition, demographics and growth, demand derivation, a comparable set with rents or prices, absorption, and a stated conclusion about depth of demand. The distinguishing feature is not length — it is that an underwriter can rebuild every number from the inputs shown without calling you."}}, {"@type": "Question", "name": "What is absorption and how is it calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Absorption is the rate at which units or space are taken up by the market, usually expressed per month. It is derived from net new demand divided by competing supply coming online in the same window. Lenders use it to test whether your lease-up schedule is plausible, so an optimistic absorption figure undermines the whole model."}}, {"@type": "Question", "name": "How many comparables does a market study need?", "acceptedAnswer": {"@type": "Answer", "text": "Enough to establish a range rather than a point — commonly six to ten genuinely competitive properties, chosen for overlap in tenant, price band and location rather than convenience. Two comps is an anecdote. MarketScope shows four of ten in the free tier with the cap stated, so nothing is hidden."}}, {"@type": "Question", "name": "Do I need an appraisal or a market study?", "acceptedAnswer": {"@type": "Answer", "text": "They answer different questions. An appraisal states an opinion of value on a defined date and must be produced by a licensed appraiser, usually engaged by the lender. A market study tests whether demand exists for what you intend to build. Most construction deals need both, and the market study normally comes first."}}]}</script>
 <script type="application/ld+json" id="neso-family-ld">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://nesohq.com/#org", "name": "NESO", "legalName": "NESO HQ LLC", "url": "https://nesohq.com/", "sameAs": ["https://now.nesohq.com/", "https://brief.nesohq.com/", "https://contractors.nesohq.com/", "https://agents.nesohq.com/", "https://nonprofits.nesohq.com/", "https://communities.nesohq.com/", "https://deltacircle.nesohq.com/", "https://partners.nesohq.com/", "https://birdseye.nesohq.com/", "https://grantfit.nesohq.com/", "https://planforge.nesohq.com/", "https://marketfit.nesohq.com/", "https://marketscope.nesohq.com/", "https://buildbrief.nesohq.com/", "https://siteshaper.nesohq.com/", "https://capstack.nesohq.com/", "https://proforma.nesohq.com/", "https://nuggie.nesohq.com/", "https://www.youtube.com/@nesonow", "https://nesohq.gumroad.com/"]}, {"@type": "WebSite", "@id": "https://marketscope.nesohq.com/#website", "url": "https://marketscope.nesohq.com/", "name": "MarketScope", "publisher": {"@id": "https://nesohq.com/#org"}, "isPartOf": {"@type": "WebSite", "@id": "https://nesohq.com/#website", "url": "https://nesohq.com/", "name": "NESO"}}]}</script>
+<style id="v2">
+/* MarketScope v2.0 (Mallory, 24 Dec 2026: "next lets update marketscope", the same update as the other tools): the light
+   theme, the market read first, your answers beside it, three next steps with free help, the full study one tap away,
+   Share, and the dark Pro box. */
+:root{--bg:#f7f5f0;--panel:#ffffff;--card:#ffffff;--line:#e4ded3;--ink:#20242b;--dim:#5c6672;--faint:#8a94a0;--blue:#1d4ed8;--green:#15803d}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.probar{display:none!important}
+header{background:#14202b;border-bottom:none;color:#fff}
+header #logo{color:#fff}#logo b{color:#93c5fd}#logo .byneso{color:#9aa6b4}.byneso a{color:#cbd5df}
+.hsub{color:#c9d3dc;font-size:13px;margin-left:8px}
+@media(max-width:760px){.hsub{display:none}}
+header .pill{background:transparent;color:#e7edf2;border-color:rgba(255,255,255,.25)}
+header .pill.pro{background:#f59e0b;color:#221a03;border:0}
+header .pill.prodone{background:transparent;color:#93c5fd;border-color:#60a5fa}
+#app{grid-template-columns:minmax(0,1fr) 380px;max-width:1240px;margin:22px auto 0;gap:22px;padding:0 16px}
+#out{order:1;padding:0 0 40px}
+#inputs{order:2;background:#fff;border:1px solid var(--line);border-right:1px solid var(--line);border-radius:16px;padding:18px;position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto;box-shadow:0 1px 3px rgba(20,30,40,.05)}
+@media(max-width:920px){#app{grid-template-columns:minmax(0,1fr)}#inputs{position:static;max-height:none;order:0;border-bottom:1px solid var(--line)}}
+.ph{font-family:Fraunces,Georgia,serif;font-size:22px;margin-bottom:2px}.phs{color:var(--dim);font-size:13px;margin-bottom:12px}
+.exbtn{border:1px solid #bfdbfe;background:#eff6ff;color:#1e40af}.exbtn:hover{background:#dbeafe}
+.exbanner{background:#eaf6f2;border-color:#a8d9cb}
+.import-box{background:#f3f7fe;border-color:#cfe0fb}
+.seg.on{border-color:#2563eb;color:#1e40af;background:#eff6ff}
+#buildBtn{background:#14202b;color:#fff;box-shadow:none}
+.comp input{background:#fff}
+#report{background:none;box-shadow:none;padding:0;border-radius:0;color:var(--ink)}
+.sheet{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin-bottom:18px;box-shadow:0 1px 3px rgba(20,30,40,.05)}
+.shd{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.shd>div:first-child{flex:1 1 360px;min-width:0}.shd .sr2{flex:0 0 auto}
+.sk{font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--dim)}
+.sn{font-family:Fraunces,Georgia,serif;font-size:28px;line-height:1.15;margin:4px 0 2px}
+.sp{font-size:13px;color:var(--dim)}
+.sv{font-size:13.5px;color:var(--ink);margin-top:10px;max-width:70ch}.sv b{color:#14202b}
+.sr2{text-align:right}.ts{font-family:Fraunces,Georgia,serif;font-size:30px;font-weight:700;line-height:1.1;margin-top:4px}.tb{font-weight:700;font-size:13px;margin-top:2px}
+.tb.ok{color:#15803d}.tb.warn{color:#b45309}.tb.bad{color:#b91c1c}
+.compc{margin-top:18px;padding-top:14px;border-top:2px solid #14202b}
+.cbar{display:grid;grid-template-columns:minmax(90px,170px) 1fr 60px;gap:10px;align-items:center;font-size:12.5px;margin-top:8px}
+.cbar i{display:block;height:12px;border-radius:99px;background:#60a5fa}.cbar.avg i{background:#14202b}
+.cbar .cn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--dim)}.cbar.avg .cn{color:#14202b;font-weight:700}
+.cbar .cv{text-align:right;font-weight:600}
+.smet{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 6px;padding-top:14px;border-top:1px solid var(--line)}
+.smet b{display:block;font-size:15px;margin-top:3px}.smet .sm{font-size:12px;color:var(--dim)}
+@media(max-width:600px){.smet{grid-template-columns:1fr 1fr}.shd .sr2{text-align:left}.sheet{padding:20px 18px}.cbar{grid-template-columns:90px 1fr 52px}}
+.steps{background:#eef4fe;border-radius:12px;padding:14px 16px;margin-top:16px}
+.steps ol{margin:8px 0 0 18px;font-size:13.5px}.steps li{margin:6px 0}.steps a{color:#1d4ed8}
+.help{margin-top:10px;font-size:12.5px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.help b{font-size:11.5px;color:var(--dim)}
+.help a{color:#1d4ed8;text-decoration:none;font-weight:600}.help a:hover{text-decoration:underline}
+details.fold{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+details.fold summary{cursor:pointer;font-weight:700;font-size:14px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+details.fold summary::-webkit-details-marker{display:none}
+details.fold summary::after{content:"\25BE";color:var(--faint);transition:transform .15s}details.fold[open] summary::after{transform:rotate(180deg)}
+details.fold summary small{font-weight:500;color:var(--dim);font-size:12px;margin-left:8px;margin-right:auto}
+.study{position:relative;margin-top:6px}
+#report .study h3{font-size:15.5px;margin:18px 0 6px}
+.locknote{font-size:12.5px;color:var(--dim);margin-top:10px}.locknote button{background:none;border:0;color:#1e40af;font-weight:700;text-decoration:underline;cursor:pointer;font:inherit;padding:0}
+.pribtn{background:#14202b;color:#fff;border:0;border-radius:9px;padding:10px 16px;font-weight:700;font-size:13px;cursor:pointer;font-family:inherit}
+.sbtns{margin-top:18px}.sbtns .smallbtn{border-radius:9px}
+.snote{font-size:11.5px;color:var(--faint);margin-top:12px}
+.procta{background:#14202b;color:#dfe6ec;border-radius:14px;padding:18px 20px;margin-bottom:16px;font-size:13.5px}
+.procta b{color:#fcd34d}
+.ctab{background:#f59e0b;color:#221a03;border-radius:999px;padding:9px 16px;font-weight:700;font-size:13px;text-decoration:none;display:inline-block;margin-top:10px}
+.ctac{background:transparent;color:#dfe6ec;border:0;text-decoration:underline;font-size:12.5px;cursor:pointer;font-family:inherit;padding:4px 0;margin-right:12px}
+.ctac.w{background:#fff;color:#14202b;text-decoration:none;border-radius:999px;padding:7px 14px;font-weight:700}
+#report .cta-neso{background:#fff}#report .cta-neso a{background:#14202b;color:#fff}
+details.more{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}details.more summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--dim)}
+#modal{background:rgba(20,32,43,.55)}
+#tourCard{box-shadow:0 18px 50px -12px rgba(20,32,43,.35)}#tourCard .tbtns button.pri{background:#14202b;border-color:#14202b;color:#fff}
+.askc{max-width:1208px;margin:26px auto;box-sizing:border-box}
+@media print{header,#inputs,.procta,.sbtns,.help,.cta-neso,.locknote,.askc,#watch,#answers{display:none!important}.sheet{box-shadow:none;border:0}details.fold>*{display:block!important}details.fold summary::after{display:none}.cbar i{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
 </head>
 <body>
 <header>
   <div id="logo"><svg width="26" height="26" viewBox="0 0 32 32"><circle cx="14" cy="14" r="8" fill="none" stroke="#60a5fa" stroke-width="2.6"/><line x1="20" y1="20" x2="26" y2="26" stroke="#f59e0b" stroke-width="3.2" stroke-linecap="round"/></svg><span class="lgwrap"><span>Market<b>Scope</b></span><span class="byneso"><a href="https://nesohq.com/" target="_blank" rel="noopener">by NESO</a></span></span></div>
+  <span class="hsub">Lender-ready market context: the demographics, the comps and the risks, in minutes.</span>
   <div class="hsp"></div>
   <button class="pill" id="tourBtn" title="Replay the 60-second tour">&#127891; Tour</button>
-  <button class="pill pro" id="proBtn">Go Pro</button>
+  <button class="pill pro" id="proBtn">Pro &middot; $19 a month</button>
 </header>
 
-<div class="tagline">
+<div class="tagline sr">
   <h1>Lender-ready market context, <em>in minutes.</em></h1>
   <p>Answer the questions a lender will ask — demographics, demand, comps, absorption — and MarketScope assembles a clean, structured market analysis. Paste your <a href="https://capstack.nesohq.com/" target="_blank" rel="noopener">CapStack</a> share-link and your capital stack folds straight into the report.</p>
 </div>
 
-<div class="flow" aria-label="How MarketScope works">
+<div class="flow sr" aria-label="How MarketScope works">
   <div class="fstep"><div class="fn">1</div><div class="ft"><b>Describe project &amp; market</b><span>Location, type, size &mdash; then the demographics a lender always asks about.</span></div></div>
   <div class="farrow">&rarr;</div>
   <div class="fstep"><div class="fn">2</div><div class="ft"><b>Add comps &amp; risks</b><span>Nearby comparables with rents and occupancy, plus the risk factors you already know about.</span></div></div>
@@ -195,15 +267,14 @@ footer{max-width:1320px;margin:0 auto;padding:0 22px 40px;color:var(--faint);fon
 <div class="probar" id="probar"><div class="probarin"><span class="pv">&#11088; Pro</span><span class="pb">10 comparables (free holds 4) &middot; full risk read with mitigation notes &middot; printable market study</span><button onclick="openPro()">See what Pro adds &rarr;</button></div></div>
 <div id="app">
   <div id="inputs">
-    <button class="exbtn" id="exBtn">&#9654; Load an example study &mdash; see a finished analysis first</button>
+    <h2 class="ph">Describe the project and market</h2><p class="phs">Type what you know; the market read updates as you go.</p>
+    <button class="exbtn" id="exBtn">Load an example study and see a finished read</button>
     <div class="exbanner" id="exBanner"><b>Harborview Lofts</b> &mdash; a 96-unit multifamily example in New Bedford, MA: demographics, three comps, and the risk flags filled in. Edit anything; your numbers replace it the moment you type.</div>
     <div class="import-box">
       <div class="import-h">⚡ Already used our tools?<span>Paste your CapStack link to autofill part of the report.</span></div>
       <input class="tin" id="ppLink" type="hidden" aria-hidden="true" style="display:none">
       <input class="tin" id="csLink" placeholder="Paste a CapStack share link…" style="margin-top:8px">
     </div>
-    <label class="lbl">Project name</label>
-    <input class="tin" id="pname" placeholder="e.g. Meridian Flats" value="">
     <div class="row2">
       <div><label class="lbl">City / county</label><input class="tin" id="ploc" placeholder="Fairview, Davidson County"></div>
       <div><label class="lbl">State</label><input class="tin" id="pstate" placeholder="TN"></div>
@@ -238,8 +309,13 @@ footer{max-width:1320px;margin:0 auto;padding:0 22px 40px;color:var(--faint);fon
     <label class="lbl">What could go wrong? <span class="sub">key risks you already see</span></label>
     <div class="segrow" id="riskRow"></div>
 
-    <label class="lbl">Prepared by</label>
-    <input class="tin" id="pby" placeholder="Your name / company">
+    <details class="more" id="moreBox"><summary>More details (optional)</summary>
+    <label class="lbl" for="pname">Project name</label>
+    <input class="tin" id="pname" placeholder="e.g. Meridian Flats" value="" maxlength="80">
+    <label class="lbl" for="pby">Prepared by</label>
+    <input class="tin" id="pby" placeholder="Your name / company" maxlength="80">
+    <div class="mini">Shown at the top of the read and on the printed study.</div>
+    </details>
 
     <button id="buildBtn">Build the analysis →</button>
     <p class="mini">A structured framework with your data in a lender-familiar format — you supply and verify the numbers; MarketScope supplies the structure, math, and polish. Not an appraisal or feasibility study.</p>
@@ -247,11 +323,6 @@ footer{max-width:1320px;margin:0 auto;padding:0 22px 40px;color:var(--faint);fon
 
   <div id="out">
     <div id="report"></div>
-    <div class="rowbtns">
-      <button class="smallbtn" id="printBtn">🖨 Print / save as PDF ${''}</button>
-      <button class="smallbtn" id="shareBtn">🔗 Share inputs</button>
-    </div>
-    <p class="disc"><b>Read this:</b> MarketScope organizes user-supplied data into a lender-familiar structure. It is not an appraisal, feasibility study, or investment advice — verify every figure against its source, and expect lenders to require third-party studies for large credits. Done-for-you deep-dive research: <a href="https://nesohq.com/#/services" target="_blank" rel="noopener">NESO market research, $600–$2,500</a>.</p>
   </div>
 </div>
 
@@ -303,7 +374,7 @@ footer{max-width:1320px;margin:0 auto;padding:0 22px 40px;color:var(--faint);fon
 </dl>
 <p class="nqa-foot">MarketScope is free to run in your browser with no account, and it installs — see below to put it on your phone or desktop.  Pro is $19 a month on its own, or comes with the Tools Pro pass for all eight NESO tools (nesohq.com/tools-pro): it adds the printable exhibit, editing and depth, and you can cancel any month. Built by <a href="https://nesohq.com/">NESO</a>, an advisory and tools practice for business and real estate. Questions: <a href="https://neso-queue.nesoai-us.workers.dev/form/intake?source=tool-marketscope">send them here</a>.</p>
 </section>
-<footer>MarketScope · v1.12 &middot; <a href="https://neso-queue.nesoai-us.workers.dev/form/feedback?source=marketscope" target="_blank" rel="noopener">Feedback</a> · © 2026 NESO — all rights reserved · Educational structure, user-supplied data. Works with <a href="https://capstack.nesohq.com/">CapStack</a> + <a href="https://proforma.nesohq.com/">ProForma</a>.<nav class="neso-family" aria-label="More NESO sites" style="flex-basis:100%;width:100%;margin-top:8px;font-size:12px;line-height:1.8;opacity:.85">Part of <a href="https://nesohq.com/">NESO</a> · <a href="https://birdseye.nesohq.com/">Bird's Eye</a> · <a href="https://grantfit.nesohq.com/">GrantFit</a> · <a href="https://planforge.nesohq.com/">PlanForge</a> · <a href="https://marketfit.nesohq.com/">MarketFit</a> · <a href="https://buildbrief.nesohq.com/">BuildBrief</a> · <a href="https://siteshaper.nesohq.com/">SiteShaper</a> · <a href="https://capstack.nesohq.com/">CapStack</a> · <a href="https://proforma.nesohq.com/">ProForma</a> · <a href="https://now.nesohq.com/">NESO Now</a> · <a href="https://brief.nesohq.com/">The NESO Brief</a></nav></footer>
+<footer>MarketScope · v2.0 &middot; <a href="https://neso-queue.nesoai-us.workers.dev/form/feedback?source=marketscope" target="_blank" rel="noopener">Feedback</a> · © 2026 NESO — all rights reserved · Educational structure, user-supplied data. Works with <a href="https://capstack.nesohq.com/">CapStack</a> + <a href="https://proforma.nesohq.com/">ProForma</a>.<nav class="neso-family" aria-label="More NESO sites" style="flex-basis:100%;width:100%;margin-top:8px;font-size:12px;line-height:1.8;opacity:.85">Part of <a href="https://nesohq.com/">NESO</a> · <a href="https://birdseye.nesohq.com/">Bird's Eye</a> · <a href="https://grantfit.nesohq.com/">GrantFit</a> · <a href="https://planforge.nesohq.com/">PlanForge</a> · <a href="https://marketfit.nesohq.com/">MarketFit</a> · <a href="https://buildbrief.nesohq.com/">BuildBrief</a> · <a href="https://siteshaper.nesohq.com/">SiteShaper</a> · <a href="https://capstack.nesohq.com/">CapStack</a> · <a href="https://proforma.nesohq.com/">ProForma</a> · <a href="https://now.nesohq.com/">NESO Now</a> · <a href="https://brief.nesohq.com/">The NESO Brief</a></nav></footer>
 <div id="modal"><div id="mcard"><button class="closex" id="mClose">×</button><h2 id="mTitle"></h2><div id="mBody"></div></div></div>
 <div id="toast"></div>
 <div id="tourCard" role="dialog" aria-label="Guided tour">
@@ -345,7 +416,8 @@ function passEnded(){const p=S.pass||{};(p.flags||['pro']).forEach(f=>S[f]=false
 })();
 function toast(t){const x=$('toast');x.textContent=t;x.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>x.classList.remove('on'),2600)}
 const fm=n=>'$'+Math.round(n).toLocaleString('en-US');
-const nz=v=>{const n=parseFloat(v);return isNaN(n)?null:n;};
+const esc=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const nz=v=>{const n=parseFloat(String(v==null?'':v).replace(/[$,\s]/g,''));return isNaN(n)?null:n;};   // v2.0: '$1,875' reads as 1875
 
 const TYPES=[['mf','🏢 Multifamily'],['sf','🏠 Single-family'],['com','🛍 Commercial'],['ind','🏭 Industrial'],['mix','🌆 Mixed-use'],['util','⚡ Utility/energy']];
 let TYPE='mf';
@@ -457,7 +529,7 @@ function openPro(msg){
    <button class="lockbtn" id="applyCode" style="background:var(--green);color:#04211a;margin:0">Apply</button></div><div style="font-size:12px;color:var(--dim);line-height:1.55;margin-top:12px">After checkout, paste the license key from your Gumroad receipt here. Pro stays on while your pass or membership is active, and you can cancel any month. A one-time code you bought before still works here.</div>`);
   $('applyCode').onclick=async()=>{const b=$('applyCode');b.disabled=true;b.textContent='\u2026';const r=await redeemCode($('codeIn').value);b.disabled=false;b.textContent='Apply';if(r.ok){S.pro=true;save();proUI();$('modal').classList.remove('on');toast('\ud83c\udf89 Pro unlocked');renderComps();build();}else toast(r.msg);};
 }
-function proUI(){const _pb=document.getElementById("probar");if(_pb)_pb.style.display=S.pro?"none":"";$('proBtn').textContent=S.pro?'✓ Pro':'Go Pro';$('proBtn').className='pill '+(S.pro?'prodone':'pro');}
+function proUI(){const _pb=document.getElementById("probar");if(_pb)_pb.style.display=S.pro?"none":"";$('proBtn').textContent=S.pro?'✓ Pro':(TOOL_LIVE?'Pro · $19 a month':'Go Pro');$('proBtn').className='pill '+(S.pro?'prodone':'pro');}
 $('proBtn').onclick=()=>S.pro?toast('Pro is active on this device ✓'):openPro();
 
 /* ---- report ---- */
@@ -479,8 +551,6 @@ function build(){
 
   let h='';
   if(!S.pro)h+=`<div class="wm"><span>DRAFT — FREE TIER</span></div>`;
-  h+=`<h2>Market Analysis: ${name}</h2>
-  <div class="meta">${typ} · ${loc}${size?' · '+size:''}${tdc?' · TDC '+fm(tdc):''} · ${new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})} · ${by}</div>`;
 
   // 1 exec summary
   h+=`<h3>1 · Executive summary</h3><p>${name} is a proposed ${typ.toLowerCase()} development in ${loc}. `+
@@ -548,18 +618,69 @@ function build(){
   // 9 sources
   h+=`<h3>${S.pro?'9':'5'} · Methodology &amp; sources</h3><p class="note">Structure by MarketScope (NESO). All market figures supplied by the preparer from public sources (Census/ACS, BLS, FRED, local records) and comparable surveys; verify before submission. This document is market context, not an appraisal or feasibility study. Companion analysis: CapStack (capital stack) — nesohq.com/#/tools.</p>`;
 
-  h+=`<div class="cta-neso"><p><b>Want the study your lender will accept?</b> NESO builds the Lender-Ready Market Study \u2014 verified demand and supply, comparables, and absorption \u2014 the analysis that sits next to the appraisal.</p><a href="${NESO_CTA}" target="_blank" rel="noopener">Have NESO build it &rarr;</a></div>`;
-  $('report').innerHTML=h;
+  /* v2.0: the market read first, the study one tap away */
+  const res=TYPE==='mf'||TYPE==='sf', money=v=>res?fm(v):'$'+(+v).toFixed(2)+'/SF';
+  const occTone=avgOcc==null?'warn':(avgOcc>=95?'ok':(avgOcc>=90?'ok':'warn'));
+  const big=avgRent!=null?money(avgRent):'No comps yet';
+  const tsub=avgRent==null?'add comparables to see it':(avgOcc!=null?avgOcc.toFixed(1)+'% occupied, '+(avgOcc>=95?'a tight market':(avgOcc>=90?'a steady market':'a soft market')):'add occupancy to read it');
+  const afford=inc?inc*0.30/12:null, nhh=(pop&&grow!=null)?Math.round(pop*grow/100/2.5):null;
+  let vh, vp;
+  if(!pop&&!comps.length){vh='Add the market and the comps to get a read.';vp='Population, income and vacancy come from Census QuickFacts; comps come from listings and property managers near the site.';}
+  else if((vac==null||vac<=5)&&(avgOcc==null||avgOcc>=95)&&(vac!=null||avgOcc!=null)){vh='Demand looks strong.';vp=(vac!=null?'Market vacancy is '+vac+'%':'')+(vac!=null&&avgOcc!=null?' and the ':(avgOcc!=null?'The ':''))+(avgOcc!=null?'comps are '+avgOcc.toFixed(1)+'% occupied':'')+(nhh?'; growth adds about '+nhh.toLocaleString()+' households a year':'')+'. Lenders will still want the supply pipeline.';}
+  else if((vac!=null&&vac>8)||(avgOcc!=null&&avgOcc<90)){vh='Lease-up will need patience.';vp='With '+(vac!=null?vac+'% market vacancy':'')+(vac!=null&&avgOcc!=null?' and ':'')+(avgOcc!=null?'comps at '+avgOcc.toFixed(1)+'% occupied':'')+', plan for a slower lease-up, concessions and bigger reserves.';}
+  else {vh='The market looks balanced.';vp='Demand and supply look roughly matched'+(nhh?', with about '+nhh.toLocaleString()+' new households a year':'')+'. The comps and the pipeline will decide your pricing.';}
+  if(res&&afford&&avgRent) vp+=' The median household can afford about '+fm(afford)+' a month at 30% of income'+(afford>=avgRent?', above the comp average.':', below the comp average, so price for above-median incomes or below the comps.');
+  const prof=[typ, loc, size, tdc?fm(tdc)+' cost':''].filter(Boolean).join(' &middot; ');
+  const steps=[];
+  if(!pop||!inc) steps.push(['Pull the demographics','Look up the county or metro in Census QuickFacts: population, growth, median household income. Note where each number came from; lenders ask.']);
+  if(comps.length<3) steps.push(['Survey the comparables','Find 3 to 6 similar properties near the site and note the rent or price and occupancy of each. Listings and a call to two property managers usually cover it.']);
+  if(!jobs) steps.push(['Name the demand drivers','Write down the major employers and anything new coming (a plant, a hospital expansion, a campus). It\u2019s the first thing a lender reads after the numbers.']);
+  if(RSEL.has('supply')) steps.push(['Count the pipeline','Ask the planning or building department for permits and projects under construction within about 3 miles; new supply sets your lease-up pace.']);
+  if((vac!=null&&vac>8)||(avgOcc!=null&&avgOcc<90)) steps.push(['Plan a slower lease-up','Size lease-up reserves and concessions to the slow case; run it in <a href="https://proforma.nesohq.com/" target="_blank" rel="noopener">ProForma</a> to see whether the building still pays.']);
+  steps.push(['Test the rents in ProForma','Put the comp average into <a href="https://proforma.nesohq.com/" target="_blank" rel="noopener">ProForma</a> and see whether the income covers the loan.']);
+  steps.push(['Fold in the capital stack','Paste your <a href="https://capstack.nesohq.com/" target="_blank" rel="noopener">CapStack</a> link above so the study shows how the project is paid for; lenders read the two together.']);
+  steps.length=3;
+  const HELP=[['Census QuickFacts','https://www.census.gov/quickfacts/'],['FRED regional data','https://fred.stlouisfed.org/'],['Census County Business Patterns','https://www.census.gov/programs-surveys/cbp.html'],['HUD fair market rents','https://www.huduser.gov/portal/datasets/fmr.html']];
+  const mx=Math.max(...rents,1);
+  const cbars=comps.filter(c=>nz(c[1])!=null).map(c=>`<div class="cbar"><span class="cn">${esc(c[0])}</span><i style="width:${(nz(c[1])/mx*100).toFixed(1)}%"></i><span class="cv">${money(nz(c[1]))}</span></div>`).join('')+
+    (avgRent!=null?`<div class="cbar avg"><span class="cn">Average</span><i style="width:${(avgRent/mx*100).toFixed(1)}%"></i><span class="cv">${money(avgRent)}</span></div>`:'');
+  const openK=new Set([...document.querySelectorAll('#report details[open]')].map(d=>d.dataset.k));
+  const procta=!S.pro?`<div class="procta"><p><b>Hand your lender the whole study.</b> Pro holds 10 comparables, adds the demand math, absorption and pricing, the entitlement and capital-stack sections and a risk register with mitigants, and prints without the draft watermark.</p>
+    <div class="rowbtns">${TOOL_LIVE?`<a class="ctab" href="${TOOL_BUY}" target="_blank" rel="noopener">Get MarketScope Pro &mdash; $19 a month &rarr;</a>`:''}<a class="ctab" href="${BUY_URL}" target="_blank" rel="noopener">Or get all eight tools &mdash; ${PASS_PRICE} &rarr;</a></div>
+    <div class="rowbtns" style="margin-top:8px"><button class="ctac" onclick="openPro()">Compare the options</button><button class="ctac w" onclick="openPro()">I have a code</button></div></div>`:'';
+  $('report').innerHTML=`<div class="sheet" id="sheet">
+    <div class="shd"><div><div class="sk">Market read, updates as you type</div><h1 class="sn">${esc(name==='Untitled Project'?'Your project':name)}</h1><div class="sp">${prof}${by&&by!=='Prepared with MarketScope'?' &middot; prepared by '+esc(by):''}</div><p class="sv"><b>${vh}</b> ${vp}</p></div>
+      <div class="sr2"><div class="sk">Comps average</div><div class="ts">${big}</div><div class="tb ${occTone}">${tsub}</div></div></div>
+    <div class="compc"><div class="sk">What similar places charge</div>${cbars||'<p class="sp" style="margin-top:8px">Add comparables on the right to see them here.</p>'}
+      ${S.pro?'':'<div class="locknote">Free holds 4 comparables; Pro holds 10. <button onclick="openPro()">See what Pro adds</button></div>'}</div>
+    <div class="smet">
+      <div><div class="sk">Population</div><b>${pop?pop.toLocaleString():'&mdash;'}</b><div class="sm">county or metro</div></div>
+      <div><div class="sk">Growth</div><b>${grow!=null?grow+'% a year':'&mdash;'}</b><div class="sm">${nhh?'about '+nhh.toLocaleString()+' households a year':'population'}</div></div>
+      <div><div class="sk">Median household income</div><b>${inc?fm(inc):'&mdash;'}</b><div class="sm">${afford&&res?'affords about '+fm(afford)+' a month':'a year'}</div></div>
+      <div><div class="sk">Market vacancy</div><b>${vac!=null?vac+'%':'&mdash;'}</b><div class="sm">${vac==null?'':vac<=5?'undersupplied':vac<=8?'in balance':'oversupplied'}</div></div>
+      <div><div class="sk">Comp occupancy</div><b>${avgOcc!=null?avgOcc.toFixed(1)+'%':'&mdash;'}</b><div class="sm">${comps.length} comparable${comps.length===1?'':'s'}</div></div>
+      <div><div class="sk">Risks flagged</div><b>${RSEL.size}</b><div class="sm">${RSEL.size?[...RSEL].map(k=>(RISKS.find(r=>r[0]===k)||['',''])[1].toLowerCase()).slice(0,2).join(', ')+(RSEL.size>2?'\u2026':''):'none yet'}</div></div>
+    </div>
+    <div class="steps"><div class="sk">Your next three steps this week</div><ol>${steps.map(x=>`<li><b>${x[0]}:</b> ${x[1]}</li>`).join('')}</ol>
+      <div class="help"><b>Free help:</b>${HELP.map(x=>`<a href="${x[1]}" target="_blank" rel="noopener">${x[0]}</a>`).join('')}</div></div>
+    <details class="fold" data-k="study"><summary>The market study, section by section<small>${S.pro?'nine sections, ready for your lender':'free draft: five sections, Pro adds four'}</small></summary><div class="study">${h}</div></details>
+    <div class="rowbtns sbtns"><button class="pribtn" id="printBtn">Print the study${S.pro?'':' (Pro)'}</button><button class="smallbtn" id="shareBtn">Share</button></div>
+    <div class="snote">Prepared with MarketScope by NESO. It organizes the numbers you enter into a lender-familiar structure; it is not an appraisal, a feasibility study or investment advice. Verify every figure against its source.</div>
+  </div>
+  ${procta}
+  <div class="cta-neso"><p><b>Want the study your lender will accept?</b> NESO builds the Lender-Ready Market Study: verified demand and supply, comparables and absorption, the analysis that sits next to the appraisal.</p><a href="${NESO_CTA}" target="_blank" rel="noopener">Have NESO build it &rarr;</a></div>`;
+  document.querySelectorAll('#report details[data-k]').forEach(d=>{if(openK.has(d.dataset.k))d.open=true;});
 }
 $('buildBtn').onclick=()=>{build();$('report').scrollIntoView({behavior:'smooth',block:'start'});};
-$('printBtn').onclick=()=>{ if(!S.pro)return openPro('Clean, watermark-free printing is a Pro feature — the free draft prints with its watermark.'); build(); window.print(); };
-$('shareBtn').onclick=async()=>{
+document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('#printBtn,#shareBtn');if(!t)return;if(t.id==='printBtn')doPrint();else doShare();});
+function doPrint(){ if(!S.pro)return openPro('Clean, watermark-free printing is a Pro feature — the free draft prints with its watermark.'); build(); window.print(); }
+async function doShare(){
   const p={n:$('pname').value,l:$('ploc').value,s:$('pstate').value,t:TYPE,z:$('psize').value,d:$('ptdc').value,
     mp:$('mpop').value,mg:$('mgrow').value,mi:$('minc').value,mv:$('mvac').value,mj:$('mjobs').value,
     c:COMPS,r:[...RSEL],pp:$('ppLink').value,cs:$('csLink').value,b:$('pby').value};
   const url=location.origin+location.pathname+'#s='+btoa(unescape(encodeURIComponent(JSON.stringify(p)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
-  try{if(navigator.share)await navigator.share({title:'MarketScope inputs',url});else{await navigator.clipboard.writeText(url);toast('🔗 Link copied');}}catch(e){try{await navigator.clipboard.writeText(url);toast('🔗 Link copied');}catch(_){}}
-};
+  try{if(navigator.share)await navigator.share({title:'MarketScope: '+($('pname').value.trim()||'market read'),url});else{await navigator.clipboard.writeText(url);toast('Link copied: it opens this read');}}catch(e){try{await navigator.clipboard.writeText(url);toast('Link copied: it opens this read');}catch(_){}}
+}
 (function(){ // load shared
   if(!location.hash.startsWith('#s='))return;
   try{const p=b64d(location.hash.slice(3));
